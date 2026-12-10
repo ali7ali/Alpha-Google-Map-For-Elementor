@@ -286,11 +286,13 @@ class Alpha_Google_Map_Widget extends Widget_Base {
 				'label'       => __( 'Map Pins', 'alpha-google-map-for-elementor' ),
 				'type'        => Controls_Manager::REPEATER,
 				'default'     => array(
-					'map_latitude'  => '51.501156639895136',
-					'map_longitude' => '-0.12479706299020504',
-					'pin_title'     => __( 'Alpha Google Maps', 'alpha-google-map-for-elementor' ),
-					'pin_desc'      => __( 'Add an optional description to your map pin', 'alpha-google-map-for-elementor' ),
-					'pin_time_desc' => __( 'Add a time table for the location pin', 'alpha-google-map-for-elementor' ),
+					array(
+						'map_latitude'  => '51.501156639895136',
+						'map_longitude' => '-0.12479706299020504',
+						'pin_title'     => __( 'Alpha Google Maps', 'alpha-google-map-for-elementor' ),
+						'pin_desc'      => __( 'Add an optional description to your map pin', 'alpha-google-map-for-elementor' ),
+						'pin_time_desc' => __( 'Add a time table for the location pin', 'alpha-google-map-for-elementor' ),
+					),
 				),
 				'fields'      => $repeater->get_controls(),
 				'title_field' => '{{{ pin_title }}}',
