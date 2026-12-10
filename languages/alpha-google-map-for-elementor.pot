@@ -2,20 +2,20 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Alpha Google Map For Elementor 1.5.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/alpha-google-map-for-elementor\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-06-17T03:51:45+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-10T09:40:14+00:00\n"
+"Project-Id-Version: Alpha Google Map For Elementor 1.5.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/alpha-google-map-for-elementor\n"
 "X-Domain: alpha-google-map-for-elementor\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: alpha-google-map-for-elementor.php
+#: alpha-google-map-for-elementor.php:3
 #: include/class-alpha-google-map.php:134
 #: include/class-alpha-google-map.php:178
 #: include/class-alpha-google-map.php:206
@@ -23,31 +23,31 @@ msgid "Alpha Google Map For Elementor"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: alpha-google-map-for-elementor.php
+#: alpha-google-map-for-elementor.php:4
 msgid "https://ali-ali.org/"
 msgstr ""
 
 #. Description of the plugin
-#: alpha-google-map-for-elementor.php
+#: alpha-google-map-for-elementor.php:5
 msgid "Premium Google Map features for WordPress."
 msgstr ""
 
 #. Author of the plugin
-#: alpha-google-map-for-elementor.php
+#: alpha-google-map-for-elementor.php:6
 msgid "Ali Ali"
 msgstr ""
 
 #. Author URI of the plugin
-#: alpha-google-map-for-elementor.php
+#: alpha-google-map-for-elementor.php:7
 msgid "https://github.com/Ali7Ali"
 msgstr ""
 
-#: alpha-google-map-for-elementor.php:49
-#: alpha-google-map-for-elementor.php:65
+#: alpha-google-map-for-elementor.php:48
+#: alpha-google-map-for-elementor.php:64
 msgid "Alpha Google Map For Elementor is already active from another plugin folder. Deactivate and delete the old copy before activating this one, or install the update using a ZIP whose top-level folder is alpha-google-map-for-elementor."
 msgstr ""
 
-#: alpha-google-map-for-elementor.php:66
+#: alpha-google-map-for-elementor.php:65
 msgid "Plugin activation blocked"
 msgstr ""
 
@@ -108,7 +108,7 @@ msgid "Icon On Active Pin"
 msgstr ""
 
 #: include/class-alpha-google-map-widget.php:207
-#: include/class-alpha-google-map-widget.php:817
+#: include/class-alpha-google-map-widget.php:819
 msgid "Size"
 msgstr ""
 
@@ -121,17 +121,17 @@ msgid "Pin Longitude"
 msgstr ""
 
 #: include/class-alpha-google-map-widget.php:246
-#: include/class-alpha-google-map-widget.php:463
+#: include/class-alpha-google-map-widget.php:465
 msgid "Title"
 msgstr ""
 
 #: include/class-alpha-google-map-widget.php:256
-#: include/class-alpha-google-map-widget.php:548
+#: include/class-alpha-google-map-widget.php:550
 msgid "Description"
 msgstr ""
 
 #: include/class-alpha-google-map-widget.php:266
-#: include/class-alpha-google-map-widget.php:633
+#: include/class-alpha-google-map-widget.php:635
 msgid "Time Table"
 msgstr ""
 
@@ -143,223 +143,223 @@ msgstr ""
 msgid "Map Pins"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:291
+#: include/class-alpha-google-map-widget.php:292
 msgid "Alpha Google Maps"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:292
+#: include/class-alpha-google-map-widget.php:293
 msgid "Add an optional description to your map pin"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:293
+#: include/class-alpha-google-map-widget.php:294
 msgid "Add a time table for the location pin"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:305
+#: include/class-alpha-google-map-widget.php:307
 msgid "Controls"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:312
+#: include/class-alpha-google-map-widget.php:314
 msgid "Map Type"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:315
+#: include/class-alpha-google-map-widget.php:317
 msgid "Road Map"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:316
+#: include/class-alpha-google-map-widget.php:318
 msgid "Satellite"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:317
+#: include/class-alpha-google-map-widget.php:319
 msgid "Terrain"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:318
+#: include/class-alpha-google-map-widget.php:320
 msgid "Hybrid"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:327
+#: include/class-alpha-google-map-widget.php:329
 msgid "Map ID (Cloud Styling)"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:329
+#: include/class-alpha-google-map-widget.php:331
 msgid "Optional. Provide a Google Maps Map ID for Cloud-based map styling."
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:337
+#: include/class-alpha-google-map-widget.php:339
 msgid "Height"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:357
+#: include/class-alpha-google-map-widget.php:359
 msgid "Zoom"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:374
+#: include/class-alpha-google-map-widget.php:376
 msgid "Disable Map Drag"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:382
+#: include/class-alpha-google-map-widget.php:384
 msgid "Map Type Controls"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:390
+#: include/class-alpha-google-map-widget.php:392
 msgid "Zoom Controls"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:398
+#: include/class-alpha-google-map-widget.php:400
 msgid "Street View Control"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:406
+#: include/class-alpha-google-map-widget.php:408
 msgid "Fullscreen Control"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:414
+#: include/class-alpha-google-map-widget.php:416
 msgid "Scroll Wheel Zoom"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:422
+#: include/class-alpha-google-map-widget.php:424
 msgid "One‑Finger Scroll (Gesture Handling)"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:424
+#: include/class-alpha-google-map-widget.php:426
 msgid "Enabled"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:425
+#: include/class-alpha-google-map-widget.php:427
 msgid "Disabled"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:434
+#: include/class-alpha-google-map-widget.php:436
 msgid "Info Container Always Opened"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:442
+#: include/class-alpha-google-map-widget.php:444
 msgid "Info Container Opened when Hovered"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:450
+#: include/class-alpha-google-map-widget.php:452
 msgid "Info Container Closed when Mouse Out"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:471
-#: include/class-alpha-google-map-widget.php:556
-#: include/class-alpha-google-map-widget.php:641
+#: include/class-alpha-google-map-widget.php:473
+#: include/class-alpha-google-map-widget.php:558
+#: include/class-alpha-google-map-widget.php:643
 msgid "Color"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:496
-#: include/class-alpha-google-map-widget.php:581
-#: include/class-alpha-google-map-widget.php:666
-#: include/class-alpha-google-map-widget.php:755
-#: include/class-alpha-google-map-widget.php:937
+#: include/class-alpha-google-map-widget.php:498
+#: include/class-alpha-google-map-widget.php:583
+#: include/class-alpha-google-map-widget.php:668
+#: include/class-alpha-google-map-widget.php:757
+#: include/class-alpha-google-map-widget.php:939
 msgid "Margin"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:508
-#: include/class-alpha-google-map-widget.php:593
-#: include/class-alpha-google-map-widget.php:678
-#: include/class-alpha-google-map-widget.php:767
-#: include/class-alpha-google-map-widget.php:949
+#: include/class-alpha-google-map-widget.php:510
+#: include/class-alpha-google-map-widget.php:595
+#: include/class-alpha-google-map-widget.php:680
+#: include/class-alpha-google-map-widget.php:769
+#: include/class-alpha-google-map-widget.php:951
 msgid "Padding"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:520
-#: include/class-alpha-google-map-widget.php:605
-#: include/class-alpha-google-map-widget.php:690
-#: include/class-alpha-google-map-widget.php:854
+#: include/class-alpha-google-map-widget.php:522
+#: include/class-alpha-google-map-widget.php:607
+#: include/class-alpha-google-map-widget.php:692
+#: include/class-alpha-google-map-widget.php:856
 msgid "Alignment"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:524
-#: include/class-alpha-google-map-widget.php:609
-#: include/class-alpha-google-map-widget.php:694
-#: include/class-alpha-google-map-widget.php:858
+#: include/class-alpha-google-map-widget.php:526
+#: include/class-alpha-google-map-widget.php:611
+#: include/class-alpha-google-map-widget.php:696
+#: include/class-alpha-google-map-widget.php:860
 msgid "Left"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:528
-#: include/class-alpha-google-map-widget.php:613
-#: include/class-alpha-google-map-widget.php:698
-#: include/class-alpha-google-map-widget.php:862
+#: include/class-alpha-google-map-widget.php:530
+#: include/class-alpha-google-map-widget.php:615
+#: include/class-alpha-google-map-widget.php:700
+#: include/class-alpha-google-map-widget.php:864
 msgid "Center"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:532
-#: include/class-alpha-google-map-widget.php:617
-#: include/class-alpha-google-map-widget.php:702
-#: include/class-alpha-google-map-widget.php:866
+#: include/class-alpha-google-map-widget.php:534
+#: include/class-alpha-google-map-widget.php:619
+#: include/class-alpha-google-map-widget.php:704
+#: include/class-alpha-google-map-widget.php:868
 msgid "Right"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:718
+#: include/class-alpha-google-map-widget.php:720
 msgid "Map"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:734
+#: include/class-alpha-google-map-widget.php:736
 msgid "Border Radius"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:746
+#: include/class-alpha-google-map-widget.php:748
 msgid "Shadow"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:782
-#: include/class-alpha-google-map-widget.php:789
-#: include/class-alpha-google-map-widget.php:896
+#: include/class-alpha-google-map-widget.php:784
+#: include/class-alpha-google-map-widget.php:791
+#: include/class-alpha-google-map-widget.php:898
 msgid "Map Title"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:794
+#: include/class-alpha-google-map-widget.php:796
 msgid "Enter your title"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:795
+#: include/class-alpha-google-map-widget.php:797
 msgid "Add Your Title Text Here"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:802
+#: include/class-alpha-google-map-widget.php:804
 msgid "Link"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:821
+#: include/class-alpha-google-map-widget.php:823
 msgid "Default"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:822
+#: include/class-alpha-google-map-widget.php:824
 msgid "Small"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:823
+#: include/class-alpha-google-map-widget.php:825
 msgid "Medium"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:824
+#: include/class-alpha-google-map-widget.php:826
 msgid "Large"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:825
+#: include/class-alpha-google-map-widget.php:827
 msgid "XL"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:826
+#: include/class-alpha-google-map-widget.php:828
 msgid "XXL"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:834
+#: include/class-alpha-google-map-widget.php:836
 msgid "HTML Tag"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:870
+#: include/class-alpha-google-map-widget.php:872
 msgid "Justified"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:884
+#: include/class-alpha-google-map-widget.php:886
 msgid "View"
 msgstr ""
 
-#: include/class-alpha-google-map-widget.php:904
+#: include/class-alpha-google-map-widget.php:906
 msgid "Text Color"
 msgstr ""
 
