@@ -5,11 +5,10 @@
  * Description: Premium Google Map features for WordPress.
  * Author:      Ali Ali
  * Author URI:  https://github.com/Ali7Ali
- * Version:     1.5.0
+ * Version:     1.5.1
  * Text Domain: alpha-google-map-for-elementor
  * Domain Path: /languages
  * Requires at least: 6.4
- * Tested up to: 7.0
  * Requires PHP: 7.4
  * License: GPLv3
  *
@@ -72,7 +71,7 @@ if ( defined( 'ALPHAMAP_ADDONS_PL_ROOT' ) && realpath( (string) ALPHAMAP_ADDONS_
 	return;
 }
 
-define( 'ALPHAMAP_VERSION', '1.5.0' );
+define( 'ALPHAMAP_VERSION', '1.5.1' );
 define( 'ALPHAMAP_ADDONS_PL_ROOT', __FILE__ );
 define( 'ALPHAMAP_PL_URL', plugins_url( '/', ALPHAMAP_ADDONS_PL_ROOT ) );
 define( 'ALPHAMAP_PL_PATH', plugin_dir_path( ALPHAMAP_ADDONS_PL_ROOT ) );
